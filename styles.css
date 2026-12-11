@@ -306,6 +306,8 @@ a { color: inherit; }
   padding-bottom: 30px;
 }
 .footer-brand .logo-text { color: var(--white); font-weight: 800; font-size: 1.15rem; }
+.footer-logo { cursor: pointer; }
+.footer-logo:hover .logo-text { color: var(--amber); }
 .footer-brand p { margin-top: 12px; font-size: .94rem; color: var(--muted-light); }
 .footer-links { display: flex; flex-direction: column; gap: 9px; }
 .footer-links a { text-decoration: none; font-weight: 600; }
